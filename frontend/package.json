@@ -41,7 +41,6 @@
     "vitest": "^3.2.7"
   },
   "overrides": {
-    "dompurify": "^3.5.1",
     "tinypool": "^2.1.2",
     "picomatch@2": "^2.3.2"
   }
